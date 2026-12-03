@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名・NAPを別途確認。CSVは電話・店名一致で照合済み",
+    "csvName": "Luca(ルカ)",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "月曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "火曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "水曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "木曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "金曜日の営業時間": "12:00-15:00, 18:00-22:00",
+      "土曜日の営業時間": "12:00-15:00, 18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=10882071446807725967",
+    "method": "Google Maps public name and NAP directly verified in browser"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=10882071446807725967",
+    "https://luca-kyoto.com/",
+    "https://restaurant.ikyu.com/120117/",
+    "https://www.instagram.com/luca_kyoto_restaurant/",
+    "https://www.tablecheck.com/ja/shops/luca/reserve"
+  ],
+  "photoSource": {
+    "folder": "1929RO9PeFYNYAvDLts-FHAK_SXDCUm-q",
+    "hero": {
+      "driveId": "1djw_mIJ27rHruoVtOOfqB7VUWra0ufph",
+      "title": "IMG_7996.PNG",
+      "width": 1179,
+      "height": 841
+    },
+    "detail": {
+      "driveId": "1Wby_sQ3R0Fuxnis_L6V_3wuyLYEcv0dF",
+      "title": "IMG_7993.PNG",
+      "width": 1179,
+      "height": 869
+    }
+  },
+  "omissions": [
+    "TableCheck現行注意事項にサービス料8%と明記。公式本文旧5%併記より現行予約条件を採用。年末年始等の特別プランは通常価格と区別。",
+    "通常営業時間はGoogle CSVを優先し日英で統一。祝日・臨時変更は来店前に予約先で確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
