@@ -1,0 +1,24 @@
+{
+  "requestedName": "Luca 京都河原町 フレンチ",
+  "confirmed": "2026-12-11",
+  "sources": [
+    "https://luca-kyoto.com/",
+    "https://www.tablecheck.com/ja/shops/luca/reserve",
+    "https://www.google.com/maps?cid=10882071446807725967"
+  ],
+  "photos": {
+    "folder": "https://drive.google.com/drive/folders/1929RO9PeFYNYAvDLts-FHAK_SXDCUm-q",
+    "cuisine": "1djw_mIJ27rHruoVtOOfqB7VUWra0ufph",
+    "season": "1rH43MrZ1Eb1eeOWpUtCrf83xuK_Xo377",
+    "amuse": "1oUXLGf7U3ttEREkhoYzNdyoSBkoJQ82V",
+    "dining": "1Wby_sQ3R0Fuxnis_L6V_3wuyLYEcv0dF",
+    "chef": "https://luca-kyoto.com/img/chef.jpg"
+  },
+  "notes": [
+    "Google Mapsの現在の公開名を直接確認、ユーザー指定と一致。",
+    "通常4コースは公式/TC一致。サービス料はTCの現在8%を採用。",
+    "特別期間のプラン料金・個別献立は固定表示せず予約ページへ。",
+    "英語対応スタッフ・個室・駐車場・支払方法など未確認情報は掲載せず。",
+    "既存Search Console確認ファイル・robotsを保持。"
+  ]
+}
