@@ -1,0 +1,72 @@
+{
+  "request": "Synagerに寄せて概念から再設計。食べログ等の写真へ変更、トップ写真差替。",
+  "reference": "https://synager.com/ja",
+  "sources": [
+    {
+      "file": "tabelog-0",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/f379651d495da7918e0354c5445dd543.jpg",
+      "bytes": 434556
+    },
+    {
+      "file": "tabelog-1",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/209fba3fbcd03444951e9f7199c5820f.jpg",
+      "bytes": 413658
+    },
+    {
+      "file": "tabelog-2",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/f4c8fff489e41ea783f77db52ce7ca7f.jpg",
+      "bytes": 500855
+    },
+    {
+      "file": "tabelog-3",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/cd0a4dd99976127dcb0c3191c3316455.jpg",
+      "bytes": 431952
+    },
+    {
+      "file": "tabelog-4",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/3aa4d0be27232d5f42c0563df6f24ef9.jpg",
+      "bytes": 313589
+    },
+    {
+      "file": "tabelog-5",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/37d89b0f45c76e35a35065b9515b20c5.jpg",
+      "bytes": 500588
+    },
+    {
+      "file": "tabelog-6",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/fcb691280ee597c2b2e290d9442cc089.jpg",
+      "bytes": 471421
+    },
+    {
+      "file": "tabelog-7",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373899/f3318207652b0e7accb999051dd83a58.jpg",
+      "bytes": 339478
+    },
+    {
+      "file": "tabelog-8",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373900/caf27007d1e06502df4f3be78cb5f8f9.jpg",
+      "bytes": 490376
+    },
+    {
+      "file": "tabelog-9",
+      "url": "https://tblg.k-img.com/restaurant/images/Rvw/373900/051c805dfa9cdaa673ae3a4a4308a874.jpg",
+      "bytes": 148706
+    },
+    {
+      "file": "official-main",
+      "url": "https://luca-kyoto.com/img/main.jpg",
+      "bytes": 1166073
+    }
+  ],
+  "selected": {
+    "hero-dish": "tabelog-3",
+    "appetizer": "tabelog-0",
+    "fish": "tabelog-1",
+    "sauce": "tabelog-2",
+    "seasonal-plate": "05",
+    "composition": "19",
+    "craft": "04",
+    "interior": "official-main"
+  },
+  "policy": "食べログの店舗メイン掲載写真から採用。口コミ写真は不使用。Drive提供写真は全20枚を再選定。公式の店内写真を採用。参考店の写真・店名・固有文章・コードの流用なし。"
+}
